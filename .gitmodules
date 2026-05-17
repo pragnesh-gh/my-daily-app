@@ -1,0 +1,3 @@
+[submodule ".claude/plugins/mattpocock-skills"]
+	path = .claude/plugins/mattpocock-skills
+	url = https://github.com/mattpocock/skills
